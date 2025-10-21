@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Esteban Moro">
+
+<title>Designing Effective Figures for Papers and Presentations</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="SUNLab_figures_files/libs/clipboard/clipboard.min.js"></script>
+<script src="SUNLab_figures_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="SUNLab_figures_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="SUNLab_figures_files/libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="SUNLab_figures_files/libs/quarto-html/popper.min.js"></script>
+<script src="SUNLab_figures_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="SUNLab_figures_files/libs/quarto-html/anchor.min.js"></script>
+<link href="SUNLab_figures_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="SUNLab_figures_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="SUNLab_figures_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="SUNLab_figures_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="SUNLab_figures_files/libs/bootstrap/bootstrap-a74871fe4945b66d259aafc266475145.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#general-principles" id="toc-general-principles" class="nav-link" data-scroll-target="#general-principles">1. General Principles</a></li>
+  <li><a href="#composition-and-layout" id="toc-composition-and-layout" class="nav-link" data-scroll-target="#composition-and-layout">2. Composition and Layout</a>
+  <ul class="collapse">
+  <li><a href="#panel-layout-examples-good-vs.-bad-layout." id="toc-panel-layout-examples-good-vs.-bad-layout." class="nav-link" data-scroll-target="#panel-layout-examples-good-vs.-bad-layout."><img src="layout.png" class="img-fluid quarto-figure quarto-figure-center" style="width:90.0%" alt="Panel layout examples — good vs.&nbsp;bad layout."></a></li>
+  </ul></li>
+  <li><a href="#typography-and-labels" id="toc-typography-and-labels" class="nav-link" data-scroll-target="#typography-and-labels">3. Typography and Labels</a></li>
+  <li><a href="#colors-and-lines" id="toc-colors-and-lines" class="nav-link" data-scroll-target="#colors-and-lines">4. Colors and Lines</a></li>
+  <li><a href="#writing-effective-figure-captions" id="toc-writing-effective-figure-captions" class="nav-link" data-scroll-target="#writing-effective-figure-captions">5. Writing Effective Figure Captions</a></li>
+  <li><a href="#technical-recommendations" id="toc-technical-recommendations" class="nav-link" data-scroll-target="#technical-recommendations">6. Technical Recommendations</a>
+  <ul class="collapse">
+  <li><a href="#file-formats-and-resolution" id="toc-file-formats-and-resolution" class="nav-link" data-scroll-target="#file-formats-and-resolution">File Formats and Resolution</a></li>
+  <li><a href="#size-scale-and-consistency" id="toc-size-scale-and-consistency" class="nav-link" data-scroll-target="#size-scale-and-consistency">Size, Scale, and Consistency</a></li>
+  <li><a href="#reproducibility-and-workflow" id="toc-reproducibility-and-workflow" class="nav-link" data-scroll-target="#reproducibility-and-workflow">Reproducibility and Workflow</a></li>
+  <li><a href="#performance-and-file-size" id="toc-performance-and-file-size" class="nav-link" data-scroll-target="#performance-and-file-size">Performance and File Size</a></li>
+  <li><a href="#print-and-accessibility" id="toc-print-and-accessibility" class="nav-link" data-scroll-target="#print-and-accessibility">Print and Accessibility</a></li>
+  </ul></li>
+  <li><a href="#figures-for-slides" id="toc-figures-for-slides" class="nav-link" data-scroll-target="#figures-for-slides">7. Figures for Slides</a>
+  <ul class="collapse">
+  <li><a href="#simplify-aggressively" id="toc-simplify-aggressively" class="nav-link" data-scroll-target="#simplify-aggressively">Simplify Aggressively</a></li>
+  <li><a href="#emphasize-contrast-and-readability" id="toc-emphasize-contrast-and-readability" class="nav-link" data-scroll-target="#emphasize-contrast-and-readability">Emphasize Contrast and Readability</a></li>
+  <li><a href="#integrate-text-and-visuals" id="toc-integrate-text-and-visuals" class="nav-link" data-scroll-target="#integrate-text-and-visuals">Integrate Text and Visuals</a></li>
+  <li><a href="#annotate-clearly" id="toc-annotate-clearly" class="nav-link" data-scroll-target="#annotate-clearly">Annotate Clearly</a></li>
+  <li><a href="#animate-sparingly" id="toc-animate-sparingly" class="nav-link" data-scroll-target="#animate-sparingly">Animate Sparingly</a></li>
+  <li><a href="#common-mistakes" id="toc-common-mistakes" class="nav-link" data-scroll-target="#common-mistakes">Common Mistakes</a></li>
+  </ul></li>
+  <li><a href="#tools-and-resources" id="toc-tools-and-resources" class="nav-link" data-scroll-target="#tools-and-resources">8. Tools and Resources</a>
+  <ul class="collapse">
+  <li><a href="#plotting-libraries" id="toc-plotting-libraries" class="nav-link" data-scroll-target="#plotting-libraries">Plotting libraries</a></li>
+  <li><a href="#vector-editors" id="toc-vector-editors" class="nav-link" data-scroll-target="#vector-editors">Vector editors</a></li>
+  <li><a href="#presentation-software" id="toc-presentation-software" class="nav-link" data-scroll-target="#presentation-software">Presentation software</a></li>
+  <li><a href="#color-tools" id="toc-color-tools" class="nav-link" data-scroll-target="#color-tools">Color tools</a></li>
+  <li><a href="#further-reading" id="toc-further-reading" class="nav-link" data-scroll-target="#further-reading">Further reading</a></li>
+  </ul></li>
+  <li><a href="#quick-checklist-before-submission" id="toc-quick-checklist-before-submission" class="nav-link" data-scroll-target="#quick-checklist-before-submission">9. Quick Checklist Before Submission</a></li>
+  </ul>
+</nav>
+</div>
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Designing Effective Figures for Papers and Presentations</h1>
+<p class="subtitle lead">A practical, slightly opinionated guide</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Esteban Moro </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="./figure1.png" class="img-fluid" width="300"></p>
+<section id="introduction" class="level1">
+<h1>Introduction</h1>
+<p>Figures are at the heart of scientific communication. They distill complex analyses into visuals that make ideas <em>immediately understandable</em> and <em>memorable</em>. A well-crafted figure doesn’t just illustrate results — it tells a story that stands on its own.</p>
+<p>Let’s not fool ourselves: <strong>figures are often the first thing readers look at</strong> in a paper or presentation. Long before diving into methods or equations, readers scan visuals to decide whether your work is clear, credible, and worth their attention. Good figures can draw them in; poor ones can lose them instantly — and the same can happen during your presentation. A confusing or cluttered slide can make your audience tune out just as quickly as a bad figure can make a reviewer stop reading.</p>
+<p>This document summarizes <strong>rules, principles, and personal opinions</strong> for designing figures for academic papers and presentations. While many of the guidelines here reflect broad consensus (and good taste), this is an <strong>opinionated guide</strong> — based on what I’ve learned from years of making, fixing, and regretting figures. Use it as a framework, not dogma.</p>
+<p><strong>In this guide:</strong></p>
+<ul>
+<li>Sections 1–6 → How to make publication-quality figures.</li>
+<li>Section 7 → How to adapt them for slides and talks.</li>
+<li>Section 8 → Tools and resources.</li>
+<li>Section 9 → Final checklist.</li>
+</ul>
+<hr>
+</section>
+<section id="general-principles" class="level1">
+<h1>1. General Principles</h1>
+<ul>
+<li><strong>Clarity first.</strong> A figure should be understandable without reading the full text.<br>
+</li>
+<li><strong>Purposeful design.</strong> Every element (panel, axis, label, color, line) must have a reason to be there.<br>
+</li>
+<li><strong>Self-contained.</strong> Include all necessary context—legends, units, variable names, scales.<br>
+</li>
+<li><strong>Consistency.</strong> Use the same colors, scales, and symbols across related figures.<br>
+</li>
+<li><strong>Reproducibility.</strong> Keep the code and data behind each figure well-organized and documented.</li>
+<li><strong>Go beyond the defaults.</strong> Default settings in plotting libraries are rarely optimal. Customize fonts, colors, and layouts to enhance readability and aesthetics.</li>
+<li><strong>Check journal-specific restrictions.</strong> Before finalizing, always review the target journal’s guidelines on figure format, allowable size, font, color modes, and file types. Example, Nature journals’ <a href="https://www.nature.com/documents/natrev-artworkguide.pdf">Guide to designing figures</a></li>
+</ul>
+<hr>
+</section>
+<section id="composition-and-layout" class="level1">
+<h1>2. Composition and Layout</h1>
+<p>A well-composed figure guides the reader’s eye naturally and conveys relationships clearly. Good composition balances structure, spacing, and simplicity.</p>
+<ul>
+<li>Use <strong>panels</strong> (A, B, C…) to show multiple related plots within one figure.<br>
+</li>
+<li>Align panels precisely and maintain equal spacing between them.<br>
+</li>
+<li>Keep a <strong>balanced aspect ratio</strong> — avoid overly wide or tall plots.<br>
+</li>
+<li>Label all axes and units explicitly and consistently.<br>
+</li>
+<li>Avoid clutter — limit to <strong>2–3 variables per plot</strong> (using two axis and maybe color) and use whitespace effectively. More than three variables, and you’ve entered abstract art territory</li>
+<li>Maintain consistent <strong>margins, font sizes, and label placement</strong> across panels.</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Use a grid or layout manager (e.g., <code>patchwork</code> in R, <code>matplotlib.gridspec</code> in Python) to maintain perfect alignment and proportional spacing between panels.</p>
+</div>
+</div>
+<p>Typical mistakes:</p>
+<ul>
+<li>❌ Way too many panels</li>
+<li>❌ Uneven spacing or misaligned panels or not enough space between panels</li>
+<li>❌ Overlapping data points, lines, or text</li>
+<li>❌ Excessive gridlines or decorations</li>
+<li>❌ Using 3D effects or unnecessary patterns like gradients or textures</li>
+</ul>
+<section id="panel-layout-examples-good-vs.-bad-layout." class="level2">
+<h2 class="anchored" data-anchor-id="panel-layout-examples-good-vs.-bad-layout."><img src="layout.png" class="img-fluid quarto-figure quarto-figure-center" style="width:90.0%" alt="Panel layout examples — good vs.&nbsp;bad layout."></h2>
+</section>
+</section>
+<section id="typography-and-labels" class="level1">
+<h1>3. Typography and Labels</h1>
+<p>Typography is how your data speaks. Good fonts, clear labels, and consistent sizing make results readable at a glance; bad typography turns signal into noise.</p>
+<ul>
+<li>Font size must be <strong>legible when printed</strong> (≥8 pt in journal layout). Try to use size similar to caption size or text.</li>
+<li>Use <strong>sans-serif</strong> fonts (Helvetica, Arial) for clean, modern visuals.</li>
+<li>Maintain <strong>consistent font sizes</strong> for titles, axis labels, tick labels, and legends across</li>
+<li>Keep labels short and informative:
+<ul>
+<li>✅ <em>Population growth</em><br>
+</li>
+<li>❌ <em>Growth of the population in the region.</em></li>
+</ul></li>
+<li>Try to reduce repeated labels by using shared axes or legends.</li>
+<li>Use <strong>bold or larger fonts</strong> for panel labels (A, B, C…) to distinguish them clearly.</li>
+<li>Don’t ever overlay text on top of data points or lines. If necessary, use callouts or arrows to point to specific features.</li>
+</ul>
+<p>Typical mistakes:</p>
+<ul>
+<li>❌ Inconsistent font sizes or styles</li>
+<li>❌ Inconsistent scales across panels<br>
+</li>
+<li>❌ Overly long or complex labels</li>
+<li>❌ Missing legends or unclear symbols</li>
+<li>❌ Axes without units or labels</li>
+<li>❌ Labels overlapping other labels or data</li>
+</ul>
+<div class="callout callout-style-default callout-caution callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Caution
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Please don’t:</strong> Comic Sans is not “playful” — it’s a cry for help.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Example: Panel layout and rescaling of fonts with ggplot
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>When combining multiple plots using <code>patchwork</code>, axis text and labels may become too small. <strong>Instead of resizing fonts manually</strong>, <strong>control layout with patchwork</strong>, and scale the figure with <code>ggsave()</code>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(patchwork)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Example plots</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>p1 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(mtcars, <span class="fu">aes</span>(wt, mpg)) <span class="sc">+</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Weight (1000 lbs)"</span>, <span class="at">y =</span> <span class="st">"MPG"</span>) <span class="sc">+</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">text =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>))  <span class="co"># readable labels</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(mtcars, <span class="fu">aes</span>(hp, mpg)) <span class="sc">+</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>() <span class="sc">+</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Horsepower"</span>, <span class="at">y =</span> <span class="st">"MPG"</span>) <span class="sc">+</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">text =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>))</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Combine with patchwork and preserve label readability</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> p1 <span class="sc">+</span> p2 <span class="sc">+</span> </span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">plot_layout</span>(<span class="at">ncol =</span> <span class="dv">2</span>, <span class="at">widths =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">1</span>)) <span class="sc">&amp;</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">axis.title =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>),</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>        <span class="at">axis.text =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">8</span>))</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="co"># Save with appropriate size but with the same aspect ratio</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave</span>(<span class="st">"combined_figure_large.png"</span>, p, <span class="at">width =</span> <span class="dv">12</span>, <span class="at">height =</span> <span class="dv">6</span>)</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave</span>(<span class="st">"combined_figure_small.png"</span>, p, <span class="at">width =</span> <span class="dv">12</span><span class="sc">*</span><span class="fl">0.5</span>, <span class="at">height =</span> <span class="dv">6</span><span class="sc">*</span><span class="fl">0.5</span>)</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">include_graphics</span>(<span class="st">"combined_figure_large.png"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="combined_figure_large.png" class="img-fluid figure-img" width="1800"></p>
+</figure>
+</div>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">include_graphics</span>(<span class="st">"combined_figure_small.png"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="combined_figure_small.png" class="img-fluid figure-img" width="900"></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</div>
+<hr>
+</section>
+<section id="colors-and-lines" class="level1">
+<h1>4. Colors and Lines</h1>
+<p>Color and line style carry meaning. Used thoughtfully they clarify patterns; used carelessly they distract, confuse, or even mislead.</p>
+<ul>
+<li>Use color <strong>only to encode information</strong>, not decoration. If it looks like a pack of Skittles exploded on your plot, it’s time to rethink.</li>
+<li>Choose <strong>colorblind-safe palettes</strong> (e.g., Viridis, ColorBrewer).</li>
+<li>Maintain <strong>consistent line thickness and symbol size</strong> within a figure and across figures.</li>
+<li><strong>Line width should be ≥1 pt for visibility</strong>.</li>
+<li>Maintain consistent palette across figures if data shown is related.</li>
+<li>It is a good idea to define a palette for the whole paper. For example, if the paper is about low-income vs.&nbsp;high-income countries, use the same colors for these categories in all figures.</li>
+<li>Prefer <strong>solid lines</strong>; avoid unnecessary patterns or 3D effects.</li>
+<li>Remember Tufte’s principle of <strong>data-ink ratio</strong>: maximize the amount of ink used to represent data, minimize non-data ink. If your plot looks like a Christmas tree, it probably violates all of them.</li>
+</ul>
+<p>Common mistakes:</p>
+<ul>
+<li>❌ Using red–green or red-blue combinations.</li>
+<li>❌ Using colorful backgrounds for the figures</li>
+<li>❌ Too many colors or styles in one plot</li>
+<li>❌ Inconsistent color schemes across figures</li>
+<li>❌ Using raster images for line plots<br>
+</li>
+<li>❌ Overcomplicated visualizations</li>
+</ul>
+<hr>
+</section>
+<section id="writing-effective-figure-captions" class="level1">
+<h1>5. Writing Effective Figure Captions</h1>
+<p>Every figure should be understandable on its own — without needing to read the full text. A good caption typically includes <strong>four elements</strong>, even if expressed briefly.</p>
+<ul>
+<li><strong>Title — A Short Message</strong>
+<ul>
+<li>Include a <strong>concise, descriptive title</strong> if the journal or format allows it.<br>
+</li>
+<li>The title should convey the <strong>main message</strong>, not just describe the topic.
+<ul>
+<li>✅ <em>“Access to grocery stores reduces unhealthy food consumption.”</em><br>
+</li>
+<li>❌ <em>“Food environment and consumption patterns.”</em><br>
+</li>
+</ul></li>
+</ul></li>
+<li><strong>What Is Shown — Describe the Content</strong>
+<ul>
+<li>Briefly explain what each <strong>panel</strong> (A, B, C…) represents.<br>
+</li>
+<li>Mention all <strong>symbols, colors, or lines</strong> not explicitly labeled in the plots.<br>
+</li>
+<li>Reference to error bars or statistical significance if shown.
+<ul>
+<li>Example: <em>Figure 1. Grocery access lowers fast-food consumption. Panel A shows the average probability of fast-food consumption (blue circles) and all food (gray circles) by income group (low, middle, high). Points are group means; vertical error bars are 95% confidence intervals. Panel B shows the same relationship controlling for travel distance to the nearest grocery store.</em></li>
+</ul></li>
+<li>Avoid repeating results from the text: summarize insights instead.</li>
+</ul></li>
+<li><strong>Why It Matters — State the Purpose</strong>
+<ul>
+<li>Add one or two short sentences explaining <strong>why the figure matters</strong>.</li>
+<li>Use simple, declarative phrasing such as:
+<ul>
+<li><em>“[…] Panel B shows the same relationship controlling for travel distance to the nearest grocery store. Controlling for access (travel distance) clarifies whether observed differences are due to the food environment rather than income alone.”</em></li>
+</ul></li>
+</ul></li>
+<li><strong>Key Takeaway — Convey the Message</strong>
+<ul>
+<li>The reader should be able to grasp the <strong>main conclusion</strong> from the figure alone.<br>
+</li>
+<li>After viewing the figure and reading the caption, they should know <em>what it demonstrates</em> and <em>why it is important</em>.<br>
+</li>
+<li>Quick test: If someone reads only the figure, can they summarize its message in one sentence?</li>
+</ul></li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Before finalizing your figure, ask a colleague unfamiliar with your work to interpret it. If they can explain what the figure shows and why it matters, your caption is working.</p>
+</div>
+</div>
+<p>Common mistakes</p>
+<ul>
+<li>❌ <strong>No title or unclear title</strong> — the reader can’t tell what the figure is about.<br>
+</li>
+<li>❌ <strong>Captions that only describe</strong> what is plotted, without explaining <em>why it matters.</em><br>
+</li>
+<li>❌ <strong>Missing description of panels</strong> (A, B, C …) or symbols/colors used in the plot.<br>
+</li>
+<li>❌ <strong>Repeating text from the Results section</strong> instead of summarizing visually.<br>
+</li>
+<li>❌ <strong>Too long</strong> — captions that turn into paragraphs of interpretation or discussion.<br>
+</li>
+<li>❌ <strong>Too short</strong> — captions that omit essential context (variables, units, data source).<br>
+</li>
+<li>❌ <strong>Inconsistent style</strong> across figures (some with titles, some without; mixed tone).<br>
+</li>
+<li>❌ <strong>No clear takeaway</strong> — the reader finishes the figure without understanding the message.<br>
+</li>
+<li>❌ <strong>Excessive technical detail</strong> (statistical tests, model parameters) that belongs in Methods.<br>
+</li>
+<li>❌ <strong>Unexplained abbreviations or acronyms</strong> used in legends or labels.<br>
+</li>
+<li>❌ <strong>Misalignment between caption and panels</strong> — panels mislabeled or out of order.</li>
+</ul>
+<hr>
+</section>
+<section id="technical-recommendations" class="level1">
+<h1>6. Technical Recommendations</h1>
+<p>Creating high-quality figures requires attention to both <strong>visual fidelity</strong> and <strong>technical reproducibility</strong>. The following practices ensure your figures remain clear, consistent, and publication-ready across formats.</p>
+<section id="file-formats-and-resolution" class="level3">
+<h3 class="anchored" data-anchor-id="file-formats-and-resolution">File Formats and Resolution</h3>
+<p>Vector formats preserve sharpness and scalability at any zoom level — crucial for journal print and projection in talks.</p>
+<ul>
+<li>Export figures as <strong>vector graphics</strong> (<code>.pdf</code>, <code>.svg</code>, <code>.eps</code>) whenever possible — ideal for plots, line drawings, and schematics.<br>
+</li>
+<li>Use <strong>≥300 dpi</strong> for <strong>raster images</strong> (maps, photos, or heatmaps).<br>
+</li>
+<li>Avoid screenshots or low-resolution exports.</li>
+</ul>
+</section>
+<section id="size-scale-and-consistency" class="level3">
+<h3 class="anchored" data-anchor-id="size-scale-and-consistency">Size, Scale, and Consistency</h3>
+<p>Consistency across figures improves the reader’s cognitive flow and gives the paper a polished, professional appearance.</p>
+<ul>
+<li>Keep consistent <strong>figure widths</strong> across the manuscript (e.g., 85 mm for single-column, 180 mm for double-column).<br>
+</li>
+<li>Maintain proportional <strong>aspect ratios</strong> across panels.<br>
+</li>
+<li>Align all figure components precisely — titles, axis labels, and legends.<br>
+</li>
+<li>For multi-panel figures, use identical font sizes, symbol scales, and padding.</li>
+</ul>
+</section>
+<section id="reproducibility-and-workflow" class="level3">
+<h3 class="anchored" data-anchor-id="reproducibility-and-workflow">Reproducibility and Workflow</h3>
+<ul>
+<li>Generate as much of the figure as possible using <strong>code</strong> (R, Python, MATLAB).<br>
+</li>
+<li>This ensures reproducibility, facilitates later updates, and keeps style parameters consistent.<br>
+</li>
+<li>Export figures to pdf or svg directly from the plotting library when possible.</li>
+<li>Use Powerpoint, Illustrator or Keynote only for final touches (panel letters, annotations).</li>
+<li>Use <strong>naming conventions</strong> for figure files (e.g., <code>fig2_food_env.pdf</code> for the main paper and <code>figS2_robustness.pdf</code> for the supplementary material). This way you can refer and find them easier.</li>
+<li>Record the software versions and libraries used for figure generation. Include them in the methods or supplementary information.</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Recommended workflow:</strong><br>
+Produce the raw figure including panels via code → export vector format → finalize details (e.g., panel letters, minor annotations) in <strong>Illustrator</strong>, <strong>Keynote</strong>, or <strong>PowerPoint</strong>.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Store your plotting scripts alongside the data and manuscript files to submit with your paper. This enhances transparency and allows reviewers to verify your results.</p>
+</div>
+</div>
+</section>
+<section id="performance-and-file-size" class="level3">
+<h3 class="anchored" data-anchor-id="performance-and-file-size">Performance and File Size</h3>
+<ul>
+<li>Complex vector graphics or layered effects can produce <strong>large files (≥10 MB)</strong>.
+<ul>
+<li>These can cause performance issues in Word, PowerPoint, or Overleaf, and may exceed journal upload limits. If Overleaf freezes, that’s your cue to simplify.</li>
+</ul></li>
+<li>Simplify vector paths when possible or rasterize non-critical layers (e.g., background textures).</li>
+</ul>
+</section>
+<section id="print-and-accessibility" class="level3">
+<h3 class="anchored" data-anchor-id="print-and-accessibility">Print and Accessibility</h3>
+<ul>
+<li>Test all figures for <strong>grayscale readability</strong> — especially when using color-coded data.<br>
+</li>
+<li>Use <strong>colorblind-safe palettes</strong> (e.g., Viridis, ColorBrewer).<br>
+</li>
+<li>Check figures under light and dark backgrounds if they’ll be shown in talks or slides.</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="figures-for-slides" class="level1">
+<h1>7. Figures for Slides</h1>
+<p>Although most of the color, typography and technical requirements for figure papers apply also to slides, designing figures for slides requires a different approach than for papers. Slides are viewed from a distance and should emphasize clarity, simplicity, and focus.</p>
+<section id="simplify-aggressively" class="level3">
+<h3 class="anchored" data-anchor-id="simplify-aggressively">Simplify Aggressively</h3>
+<ul>
+<li>One <strong>main idea per slide</strong> — don’t reproduce complex multi-panel figures.<br>
+</li>
+<li>Remove unnecessary gridlines, legends, and text.<br>
+</li>
+<li>Use <strong>large fonts (≥18 pt)</strong> and <strong>thick lines</strong> for visibility.</li>
+</ul>
+</section>
+<section id="emphasize-contrast-and-readability" class="level3">
+<h3 class="anchored" data-anchor-id="emphasize-contrast-and-readability">Emphasize Contrast and Readability</h3>
+<ul>
+<li>Use <strong>high-contrast</strong> color schemes (dark colors on a white background is better).<br>
+</li>
+<li>Avoid red–green combinations and ensure readability on projectors.<br>
+</li>
+<li>Test in both <strong>light mode and dark mode</strong> presentation themes.</li>
+</ul>
+</section>
+<section id="integrate-text-and-visuals" class="level3">
+<h3 class="anchored" data-anchor-id="integrate-text-and-visuals">Integrate Text and Visuals</h3>
+<ul>
+<li>Replace full captions with <strong>short, declarative slide titles</strong> that express the message.
+<ul>
+<li>✅ <em>“Free-fare policy increased leisure mobility by 15%.”</em><br>
+</li>
+<li>❌ <em>“Results of Policy Evaluation.”</em><br>
+</li>
+</ul></li>
+<li>A good slide should contain only a few words, a clear figure, and a concise title.<br>
+</li>
+<li>Remember: slides are there to <strong>support your talk</strong>, not to replace it.<br>
+</li>
+<li>And remember: people often <strong>take pictures of slides</strong>, so make sure each one is clear, self-contained, and informative even without your narration.</li>
+</ul>
+</section>
+<section id="annotate-clearly" class="level3">
+<h3 class="anchored" data-anchor-id="annotate-clearly">Annotate Clearly</h3>
+<ul>
+<li>Annotate <strong>directly on the figure</strong>, not beside it, and avoid long bullet lists.<br>
+</li>
+<li>Use your slide software’s <strong>arrows, boxes, or callouts</strong> to highlight key areas — but <strong>avoid animations</strong> for emphasis.<br>
+</li>
+<li>Keep annotations <strong>minimal and purposeful</strong> — each one should clarify, not clutter.</li>
+</ul>
+</section>
+<section id="animate-sparingly" class="level3">
+<h3 class="anchored" data-anchor-id="animate-sparingly">Animate Sparingly</h3>
+<ul>
+<li>Reveal information step by step to guide attention, but use with caution —it can be distracting. If your slide transitions rival Pixar, you’ve gone too far.</li>
+<li>Use <strong>color, opacity, or framing</strong> (not motion) to highlight key points. - Avoid excessive 3d colorful useless transitions or animations — subtle fades work best. But please: no spinning 3d pie charts. Ever.</li>
+<li>Animations also make it harder to export slides to pdf for sharing, and to move back and forth between slides during the Q&amp;A session. Use them with caution.<br>
+</li>
+<li>If you <em>really, really, really</em> need to animate, use libraries like <code>plotly</code>, <code>matplotlib.animation</code>, or <code>gganimate</code> to present your data — not PowerPoint spirals.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Remember:</strong> If your audience remembers your transitions more than your results, you’ve overdesigned.</p>
+</div>
+</div>
+</section>
+<section id="common-mistakes" class="level2">
+<h2 class="anchored" data-anchor-id="common-mistakes">Common Mistakes</h2>
+<ul>
+<li>❌ Using figures from papers without simplification<br>
+</li>
+<li>❌ Fonts too small to read at the back of the room<br>
+</li>
+<li>❌ Overcrowded or low-contrast visuals<br>
+</li>
+<li>❌ Too many colors or moving elements<br>
+</li>
+<li>❌ Slides that repeat all figure text in bullets</li>
+<li>❌ Complex multi-panel figures that are hard to interpret quickly</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>When in doubt, show <em>less data</em> but <em>more story</em>.<br>
+A single clear visual often communicates more than a complex multi-panel figure.</p>
+</div>
+</div>
+<hr>
+</section>
+</section>
+<section id="tools-and-resources" class="level1">
+<h1>8. Tools and Resources</h1>
+<p>A practical toolkit to take figures from code to camera-ready: libraries to generate plots, editors to polish them, and references to keep choices consistent and defensible.</p>
+<section id="plotting-libraries" class="level3">
+<h3 class="anchored" data-anchor-id="plotting-libraries">Plotting libraries</h3>
+<p>Produce figures with code for reproducibility and easy updates. - <strong>Python:</strong> <code>matplotlib</code>, <code>plotly</code>, <code>bokeh</code>, <code>altair</code> - <strong>R:</strong> <code>ggplot2</code>, <code>plotly</code>, <code>echarts4r</code> - <strong>Helpful layout helpers:</strong> <code>patchwork</code> (R), <code>cowplot</code> (R), <code>matplotlib.gridspec</code> (Py)</p>
+</section>
+<section id="vector-editors" class="level3">
+<h3 class="anchored" data-anchor-id="vector-editors">Vector editors</h3>
+<p>Use a vector editor only for final touches (panel letters, small annotations). - <strong>Illustrator</strong>, <strong>Inkscape</strong>, <strong>Affinity Designer</strong>, <strong>Keynote</strong>, <strong>PowerPoint</strong> - Keep text editable; avoid rasterizing lines. Paste PDFs into Keynote/PowerPoint to preserve vectors.</p>
+</section>
+<section id="presentation-software" class="level3">
+<h3 class="anchored" data-anchor-id="presentation-software">Presentation software</h3>
+<p>Design slides so figures stay crisp, consistent, and readable. You can work <strong>GUI-first</strong> (Keynote/PowerPoint/Google Slides) or <strong>code-first</strong> (Quarto, R Markdown, Jupyter).</p>
+<ul>
+<li><strong>GUI-first tools</strong> are ideal for polishing and storytelling.
+<ul>
+<li>Use them when your figures are already finalized and you need flexibility to arrange, annotate, or tailor visuals for a specific audience.<br>
+</li>
+<li>They’re fast, intuitive, and perfect for late-night “I just need to move this label a bit” edits.</li>
+</ul></li>
+<li><strong>Code-first tools</strong> shine when you value <strong>reproducibility</strong> and consistency across papers, reports, and slides.<br>
+They keep figures, text, and results in sync — change the data once, and everything updates.<br>
+Great for research workflows, recurring talks, and collaborative projects.
+<ul>
+<li>In <strong>R</strong>, use <a href="https://github.com/yihui/xaringan"><code>xaringan</code></a> or <a href="https://quarto.org/docs/presentations/revealjs/"><code>revealjs</code></a> to build HTML slides that update automatically when code changes.<br>
+</li>
+<li>In <strong>Python</strong>, tools like <a href="https://github.com/damianavila/RISE"><code>RISE</code></a>` or Quarto Reveal.js integrate seamlessly with Jupyter notebooks.<br>
+</li>
+<li>With <strong>Quarto</strong>, you can export the same source file as <strong>PDF, PowerPoint, or HTML</strong>, keeping your figures consistent across formats.</li>
+</ul></li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>When to choose which:</strong><br>
+- Use <strong>GUI tools</strong> when polishing or presenting finalized results.<br>
+- Use <strong>code-first tools</strong> when your figures evolve with your analysis or when you need full reproducibility across outputs.</p>
+</div>
+</div>
+</section>
+<section id="color-tools" class="level3">
+<h3 class="anchored" data-anchor-id="color-tools">Color tools</h3>
+<ul>
+<li><p><strong><a href="https://colorbrewer2.org">ColorBrewer</a></strong> – The gold standard for <strong>data visualization palettes</strong>.<br>
+Designed for maps and charts, it classifies palettes as <strong>sequential</strong>, <strong>diverging</strong>, or <strong>qualitative</strong>, and indicates whether they’re <strong>colorblind-safe</strong> or <strong>print-friendly</strong>.<br>
+Ideal for scientific figures where meaning must come before style.</p></li>
+<li><p><strong><a href="https://coolors.co">Coolors.co</a></strong> – Perfect for <strong>creative palette exploration</strong>.<br>
+Generates cohesive color schemes quickly and lets you lock colors or adjust contrast.<br>
+Great for finding accent colors or building a consistent color identity across a paper or slide deck.</p></li>
+<li><p><strong><a href="https://projects.susielu.com/viz-palette">Viz Palette</a></strong> – Created by data visualization experts <strong>Susie Lu</strong> and <strong>Elijah Meeks</strong>, this tool helps you <strong>see how your palette performs in context</strong> — on bars, lines, and maps.<br>
+It also simulates color vision deficiencies to ensure accessibility.</p></li>
+<li><p><strong><a href="https://www.color-blindness.com/coblis-color-blindness-simulator/">Coblis Color Blindness Simulator</a></strong> – Upload a figure and check how it looks to viewers with different types of color blindness.<br>
+You’ll be surprised how often red and orange blur together.</p></li>
+</ul>
+</section>
+<section id="further-reading" class="level3">
+<h3 class="anchored">Further reading</h3>
+<p>A few classic and trustworthy sources for anyone designing scientific figures:</p>
+<ul>
+<li>Rougier et al.&nbsp;(2014). <em>Ten Simple Rules for Better Figures.</em> <a href="https://doi.org/10.1371/journal.pcbi.1003833">PLOS Computational Biology</a>. <span class="citation" data-cites="rougier2014">(<a href="#ref-rougier2014" role="doc-biblioref">Rougier, Droettboom, and Bourne 2014</a>)</span></li>
+<li><em>Nature</em> journals’ <a href="https://www.nature.com/documents/natrev-artworkguide.pdf">Guide to Designing Figures</a>. <span class="citation" data-cites="natureguide">(<a href="#ref-natureguide" role="doc-biblioref">Nature Research 2023</a>)</span></li>
+<li><h2 id="edward-tufte-2001.-the-visual-display-of-quantitative-information.-cheshire-ct-graphics-press.-tufte2001" class="anchored" data-anchor-id="further-reading">Edward Tufte (2001). <em>The Visual Display of Quantitative Information.</em> Cheshire, CT: Graphics Press. <span class="citation" data-cites="tufte2001">(<a href="#ref-tufte2001" role="doc-biblioref">Tufte 2001</a>)</span></h2></li>
+</ul>
+</section>
+</section>
+<section id="quick-checklist-before-submission" class="level1">
+<h1>9. Quick Checklist Before Submission</h1>
+<p>Before submitting your paper or slides, verify that every figure meets the following criteria. This checklist helps ensure your visuals are clear, consistent, and publication-ready.</p>
+<p>If your figure still looks good after being projected by a cheap conference projector at 8 a.m., congratulations—you’ve mastered the art.</p>
+<ul class="task-list">
+<li><label><input type="checkbox"><strong>Axes labeled</strong>, with units and clear variable names<br>
+</label></li>
+<li><label><input type="checkbox"><strong>Captions self-contained</strong> — what, why, and takeaway<br>
+</label></li>
+<li><label><input type="checkbox"><strong>One clear story</strong> per figure<br>
+</label></li>
+<li><label><input type="checkbox"><strong>Font sizes readable</strong> and consistent<br>
+</label></li>
+<li><label><input type="checkbox"><strong>Colors</strong> distinguishable in grayscale and colorblind-safe<br>
+</label></li>
+<li><label><input type="checkbox"><strong>Panels aligned</strong>, spacing even, legends clear</label></li>
+<li><label><input type="checkbox"><strong>Exported at publication quality</strong> (vector or ≥300 dpi)<br>
+</label></li>
+<li><label><input type="checkbox"><strong>File size reasonable</strong> (&lt;10 MB) and renders correctly in PDF/Word</label></li>
+</ul>
+<hr>
+<p><em>Last updated: October 2025</em><br>
+<em>Author: Esteban Moro</em></p>
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-natureguide" class="csl-entry" role="listitem">
+Nature Research. 2023. <span>“Nature Journals’ Guide to Designing Figures.”</span> <a href="https://www.nature.com/documents/natrev-artworkguide.pdf" class="uri">https://www.nature.com/documents/natrev-artworkguide.pdf</a>.
+</div>
+<div id="ref-rougier2014" class="csl-entry" role="listitem">
+Rougier, Nicolas P., Michael Droettboom, and Philip E. Bourne. 2014. <span>“Ten Simple Rules for Better Figures.”</span> <em>PLoS Computational Biology</em> 10 (9): e1003833. <a href="https://doi.org/10.1371/journal.pcbi.1003833">https://doi.org/10.1371/journal.pcbi.1003833</a>.
+</div>
+<div id="ref-tufte2001" class="csl-entry" role="listitem">
+Tufte, Edward R. 2001. <em>The Visual Display of Quantitative Information</em>. 2nd ed. Cheshire, CT: Graphics Press.
+</div>
+</div></section></div></main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
