@@ -318,6 +318,7 @@ A practical toolkit to take figures from code to camera-ready: libraries to gene
 ### Plotting libraries
 
 Produce figures with code for reproducibility and easy updates.
+
 - **Python:** `matplotlib`, `plotly`, `bokeh`, `altair`
 - **R:** `ggplot2`, `plotly`, `echarts4r`
 - **Helpful layout helpers:** `patchwork` (R), `cowplot` (R), `matplotlib.gridspec` (Py)
